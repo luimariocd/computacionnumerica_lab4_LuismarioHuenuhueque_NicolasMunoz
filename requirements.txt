@@ -1,0 +1,5 @@
+# Laboratorio 4 - Cálculo Numérico
+# El proyecto usa solo la biblioteca estándar de Python 3.10+.
+# No se requieren dependencias externas.
+#
+# Verificado con Python 3.14.
