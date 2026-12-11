@@ -1,6 +1,6 @@
 # Laboratorio 4 — Sistema frontal de junio de 2023 en el Maule
 
-**Asignatura:** Cálculo Numérico  
+**Asignatura:** Computacion Numérica
 **Integrantes:** Luismario Huenuhueque y Nicolás Muñoz  
 **Sección:** 2  
 **Repositorio:** `computacionnumerica_lab4_luismariohuenuhueque`
