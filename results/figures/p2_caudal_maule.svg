@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="440" viewBox="0 0 760 440" font-family="Arial, Helvetica, sans-serif">
+<rect width="760" height="440" fill="#ffffff"/>
+<text x="380.0" y="28" text-anchor="middle" font-size="18" font-weight="bold" fill="#1f2937">P2 - Caudal medio diario del río Maule</text>
+<line x1="80.0" y1="55" x2="80.0" y2="380" stroke="#e5e7eb" stroke-width="1"/>
+<text x="80.0" y="400" text-anchor="middle" font-size="12" fill="#374151">-10</text>
+<line x1="172.9" y1="55" x2="172.9" y2="380" stroke="#e5e7eb" stroke-width="1"/>
+<text x="172.9" y="400" text-anchor="middle" font-size="12" fill="#374151">-5</text>
+<line x1="265.7" y1="55" x2="265.7" y2="380" stroke="#e5e7eb" stroke-width="1"/>
+<text x="265.7" y="400" text-anchor="middle" font-size="12" fill="#374151">0</text>
+<line x1="358.6" y1="55" x2="358.6" y2="380" stroke="#e5e7eb" stroke-width="1"/>
+<text x="358.6" y="400" text-anchor="middle" font-size="12" fill="#374151">5</text>
+<line x1="451.4" y1="55" x2="451.4" y2="380" stroke="#e5e7eb" stroke-width="1"/>
+<text x="451.4" y="400" text-anchor="middle" font-size="12" fill="#374151">10</text>
+<line x1="544.3" y1="55" x2="544.3" y2="380" stroke="#e5e7eb" stroke-width="1"/>
+<text x="544.3" y="400" text-anchor="middle" font-size="12" fill="#374151">15</text>
+<line x1="637.1" y1="55" x2="637.1" y2="380" stroke="#e5e7eb" stroke-width="1"/>
+<text x="637.1" y="400" text-anchor="middle" font-size="12" fill="#374151">20</text>
+<line x1="730.0" y1="55" x2="730.0" y2="380" stroke="#e5e7eb" stroke-width="1"/>
+<text x="730.0" y="400" text-anchor="middle" font-size="12" fill="#374151">25</text>
+<line x1="80" y1="380.0" x2="730" y2="380.0" stroke="#e5e7eb" stroke-width="1"/>
+<text x="70" y="384.0" text-anchor="end" font-size="12" fill="#374151">0</text>
+<line x1="80" y1="325.8" x2="730" y2="325.8" stroke="#e5e7eb" stroke-width="1"/>
+<text x="70" y="329.8" text-anchor="end" font-size="12" fill="#374151">1000</text>
+<line x1="80" y1="271.7" x2="730" y2="271.7" stroke="#e5e7eb" stroke-width="1"/>
+<text x="70" y="275.7" text-anchor="end" font-size="12" fill="#374151">2000</text>
+<line x1="80" y1="217.5" x2="730" y2="217.5" stroke="#e5e7eb" stroke-width="1"/>
+<text x="70" y="221.5" text-anchor="end" font-size="12" fill="#374151">3000</text>
+<line x1="80" y1="163.3" x2="730" y2="163.3" stroke="#e5e7eb" stroke-width="1"/>
+<text x="70" y="167.3" text-anchor="end" font-size="12" fill="#374151">4000</text>
+<line x1="80" y1="109.2" x2="730" y2="109.2" stroke="#e5e7eb" stroke-width="1"/>
+<text x="70" y="113.2" text-anchor="end" font-size="12" fill="#374151">5000</text>
+<line x1="80" y1="55.0" x2="730" y2="55.0" stroke="#e5e7eb" stroke-width="1"/>
+<text x="70" y="59.0" text-anchor="end" font-size="12" fill="#374151">6000</text>
+<line x1="80" y1="55" x2="80" y2="380" stroke="#111827" stroke-width="1.5"/>
+<line x1="80" y1="380" x2="730" y2="380" stroke="#111827" stroke-width="1.5"/>
+<text x="405.0" y="425" text-anchor="middle" font-size="14" fill="#111827">t [días] desde el 22 de junio</text>
+<text x="20" y="217.5" text-anchor="middle" font-size="14" fill="#111827" transform="rotate(-90 20 217.5)">Q(t) [m3/s]</text>
+<polyline points="135.7,361.0 154.3,362.1 172.9,363.0 191.4,363.8 210.0,364.4 228.6,365.0 247.1,365.5 265.7,321.9 284.3,193.5 302.9,83.1 321.4,97.7 340.0,188.7 358.6,249.2 377.1,272.7 395.7,290.2 414.3,301.0 432.9,308.0 451.4,305.5 470.0,296.9 488.6,299.4 507.1,301.6 525.7,307.5 544.3,313.4 562.9,308.8 581.4,307.8 600.0,315.4 618.6,320.9 637.1,314.3 655.7,311.1 674.3,319.0 692.9,325.1" fill="none" stroke="#2563eb" stroke-width="2.5"/>
+<circle cx="135.7" cy="361.0" r="3.5" fill="#2563eb"/>
+<circle cx="154.3" cy="362.1" r="3.5" fill="#2563eb"/>
+<circle cx="172.9" cy="363.0" r="3.5" fill="#2563eb"/>
+<circle cx="191.4" cy="363.8" r="3.5" fill="#2563eb"/>
+<circle cx="210.0" cy="364.4" r="3.5" fill="#2563eb"/>
+<circle cx="228.6" cy="365.0" r="3.5" fill="#2563eb"/>
+<circle cx="247.1" cy="365.5" r="3.5" fill="#2563eb"/>
+<circle cx="265.7" cy="321.9" r="3.5" fill="#2563eb"/>
+<circle cx="284.3" cy="193.5" r="3.5" fill="#2563eb"/>
+<circle cx="302.9" cy="83.1" r="3.5" fill="#2563eb"/>
+<circle cx="321.4" cy="97.7" r="3.5" fill="#2563eb"/>
+<circle cx="340.0" cy="188.7" r="3.5" fill="#2563eb"/>
+<circle cx="358.6" cy="249.2" r="3.5" fill="#2563eb"/>
+<circle cx="377.1" cy="272.7" r="3.5" fill="#2563eb"/>
+<circle cx="395.7" cy="290.2" r="3.5" fill="#2563eb"/>
+<circle cx="414.3" cy="301.0" r="3.5" fill="#2563eb"/>
+<circle cx="432.9" cy="308.0" r="3.5" fill="#2563eb"/>
+<circle cx="451.4" cy="305.5" r="3.5" fill="#2563eb"/>
+<circle cx="470.0" cy="296.9" r="3.5" fill="#2563eb"/>
+<circle cx="488.6" cy="299.4" r="3.5" fill="#2563eb"/>
+<circle cx="507.1" cy="301.6" r="3.5" fill="#2563eb"/>
+<circle cx="525.7" cy="307.5" r="3.5" fill="#2563eb"/>
+<circle cx="544.3" cy="313.4" r="3.5" fill="#2563eb"/>
+<circle cx="562.9" cy="308.8" r="3.5" fill="#2563eb"/>
+<circle cx="581.4" cy="307.8" r="3.5" fill="#2563eb"/>
+<circle cx="600.0" cy="315.4" r="3.5" fill="#2563eb"/>
+<circle cx="618.6" cy="320.9" r="3.5" fill="#2563eb"/>
+<circle cx="637.1" cy="314.3" r="3.5" fill="#2563eb"/>
+<circle cx="655.7" cy="311.1" r="3.5" fill="#2563eb"/>
+<circle cx="674.3" cy="319.0" r="3.5" fill="#2563eb"/>
+<circle cx="692.9" cy="325.1" r="3.5" fill="#2563eb"/>
+<circle cx="311.1" cy="67.8" r="6" fill="#dc2626"/>
+<text x="320.1" y="58.8" font-size="12" fill="#dc2626">peak ~ 24 jun 10:36</text>
+</svg>
